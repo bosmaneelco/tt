@@ -1,0 +1,246 @@
+layout: {zmk_keyboard: lily58}
+layers:
+  Base:
+  - '`'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - \
+  - TAB
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - '-'
+  - {t: ESCAPE, h: BlutoofNumbers}
+  - A
+  - S
+  - D
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - ;
+  - ''''
+  - LEFT SHIFT
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - '&mkp LCLK'
+  - '&mkp RCLK'
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - RSHFT
+  - LALT
+  - LGUI
+  - LCTRL
+  - {t: SPACE, h: FuncSym}
+  - {t: ENTER, h: NavWrapMath}
+  - RCTRL
+  - RWIN
+  - BSPC
+  NavWrapMath:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''''
+  - '"'
+  - '`'
+  - '['
+  - (
+  - )
+  - ']'
+  - ''
+  - {t: ▽, type: trans}
+  - ''
+  - '='
+  - KP PLUS
+  - KP MINUS
+  - KP DIVIDE
+  - KP MULTIPLY
+  - LEFT
+  - DOWN
+  - UP ARROW
+  - RIGHT
+  - '{'
+  - {t: ▽, type: trans}
+  - '&caps_word'
+  - '&assign_py'
+  - '&assign_type'
+  - _
+  - ':'
+  - '~'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - HOME
+  - PAGE DOWN
+  - PAGE UP
+  - END
+  - '}'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - BSPC
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  FuncSym:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - PRINTSCREEN
+  - {t: ▽, type: trans}
+  - F1
+  - F2
+  - F2
+  - F4
+  - F5
+  - F6
+  - F7
+  - F8
+  - F9
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - '!'
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - ^
+  - '&'
+  - '|'
+  - \
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - '&assign_R'
+  - '&assign_py'
+  - '&pipe_R'
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - F10
+  - F11
+  - F12
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - DEL
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  BlutoofNumbers:
+  - BT CLR
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - {t: BT, h: '4'}
+  - BACKSPACE
+  - KP 7
+  - KP 8
+  - KP 9
+  - KP SUBTRACT
+  - KP CLEAR
+  - ''
+  - MUTE
+  - VOL DN
+  - VOLUME UP
+  - BRI UP
+  - ''
+  - TAB
+  - KP 4
+  - KP 5
+  - KP 6
+  - KP PLUS
+  - KP EQUAL
+  - {type: held}
+  - PREV
+  - NEXT
+  - PLAY PAUSE
+  - BRI DN
+  - ''
+  - SPACE
+  - KP 1
+  - KP 2
+  - KP 3
+  - KP MULTIPLY
+  - KP ENTER
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - KP 0
+  - KP 0
+  - .
+  - KP DIVIDE
+  - KP ENTER
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+
+combos:
+- p: [0, 11]
+  k: {t: Mac, h: toggle}
+  l: [Base]
+
+- p: [49, 36]
+  k: '&caps_word'
